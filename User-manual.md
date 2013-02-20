@@ -55,10 +55,10 @@ Compared to traditional file importing plugins (tag mask or regular expression i
 
 ## === Media details, cover art and fanart downloader ===
 
-  * Matches the media file's unique hash or 'fingerprint' with online databases (themoviedb.org, opensubtitles.org and MusicIP) to identify films, tv episodes and music. Requires no previously existing information for the media file to recognize it and tremendously maximizes the identifier's acurracy and minimizes the need of identifying assistance from the user.
+* Matches the media file's unique hash or 'fingerprint' with online databases (themoviedb.org, opensubtitles.org and MusicIP) to identify films, tv episodes and music. Requires no previously existing information for the media file to recognize it and tremendously maximizes the identifier's acurracy and minimizes the need of identifying assistance from the user.
 
 
- * Downloads media information from multiple online databases:
+* Downloads media information from multiple online databases:
    * IMDb, TMDb (themoviedb.org), OSDb (opensubtitles.org) and AMG (allmovie.com) for films.
    * TVdb (tvdb.com) and IMDbTV for tv series.
    * MusicDNS and AMG (allmusic.com) for music.
@@ -92,25 +92,25 @@ Compared to traditional file importing plugins (tag mask or regular expression i
 
 
 
-=== Song lyrics downloader ===  
+## === Song lyrics downloader ===  
 
  * Downloads lyrics for your songs and imports them into your music section to be used by themes which support lyrics display.
 
 
 
-=== Media Organizer ===
+## === Media Organizer ===
 
  * Automatically sorts (renames and moves) identified media files to your specified locations for each media type according to your desired filesystem structure.
 
 
 
-=== Online Content Downloader ===
+## === Online Content Downloader ===
 
  * Downloads to the user's specified location any online file the address (URL) of which is contained in the user's specified tag of the media library. Possible applications for this feature are downloading online trailers or online images.
 
 
 
-=== Library Cleaner ===
+## === Library Cleaner ===
 
  * Automatically deletes library items which refer to non-existent (deleted) media files. The built-in network diagnostics will ensure that files residing on offline drives will not be accidentaly deleted.
 
@@ -120,7 +120,7 @@ Compared to traditional file importing plugins (tag mask or regular expression i
 
 
 
-=== Library Backup & Restore ===
+## === Library Backup & Restore ===
 
  * Has the ability to automatically backup your media sections to the disk location of your choice. These sections can be later restored/importer by the same or another MediaFairy import instance running on any computer of your local network.
 
@@ -130,19 +130,19 @@ Compared to traditional file importing plugins (tag mask or regular expression i
 
 
 
-=== Archive Extractor ===  
+## === Archive Extractor ===  
 
 ::- Automatically extracts compressed archives contained in the specified media locations and imports any media files of interest they contain. Optionally deletes extracted archives. Is also able to mantain a user-specified free space amount.
 
 
 
-===Media Archiver ===    
+## ===Media Archiver ===    
 
 ::- Optionally compresses and stores in your specified location a compressed archive for each already watched film, (containing the entire film's directory) for disk space and archiving purposes. Each archived film is removed from the media library, ensuring that only new material is displayed in the frontend.
 
 
 
-=== Film Releases Updater ===   
+## === Film Releases Updater ===   
 
 ::- Scans the user-provided rss feeds for newly available film releases and downloads those films using your default Bittorrent client. LegalTorrents.com (default source) is tested to work but other sources may work as well.
 
