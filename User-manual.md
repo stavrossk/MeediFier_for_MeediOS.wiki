@@ -1,15 +1,18 @@
-= Summary =
+# = Summary =
 
 MediaFairy is a  multi-purpose media importer and updater which aims to provide a complete solution for Meedio/MeediOS users to easily import and acquire meta-information for their media collections.  The plugin currently supports importing of Movies, TV Shows, Music, Games and RSS news.
 
 
 
+***
 
 
-= Features =
+
+# = Features =
 
 
-=== Intelligent & adaptive media files importer: ===
+## === Intelligent & adaptive media files importer: ===
+
 
 Compared to traditional file importing plugins (tag mask or regular expression importers), MediaFairy's built-in media file importer:
 
@@ -23,7 +26,7 @@ Compared to traditional file importing plugins (tag mask or regular expression i
 
 
 
-=== Audio Tag importer ===
+## === Audio Tag importer ===
 
   * Extracts the track information contained in the audio file's IDV3 tags and imports them in their respective library tags.
 
@@ -31,13 +34,13 @@ Compared to traditional file importing plugins (tag mask or regular expression i
 
 
 
-=== Media Information importer ===
+## === Media Information importer ===
 
   * Similarly to the popular MediaInfo plugin, this process will analyze your media files and import media information like video/audio formats and bitrate qualities. Most modern themes display this information graphically on the frontend's interface.
 
 
 
-=== Built-in filenames parser and cleaner ===
+## === Built-in filenames parser and cleaner ===
 
   * Inspired from the SmartMovieSorter and SmartSeriesSorter plugins, the purpose of this sub-process is to detect the media material's title from the filesystem and extract adittional information about the material which will later help the online identifier to recognize and import details for the media product More specifically:
 
@@ -50,7 +53,7 @@ Compared to traditional file importing plugins (tag mask or regular expression i
 
 
 
-=== Media details, cover art and fanart downloader ===
+## === Media details, cover art and fanart downloader ===
 
   * Matches the media file's unique hash or 'fingerprint' with online databases (themoviedb.org, opensubtitles.org and MusicIP) to identify films, tv episodes and music. Requires no previously existing information for the media file to recognize it and tremendously maximizes the identifier's acurracy and minimizes the need of identifying assistance from the user.
 
@@ -79,7 +82,7 @@ Compared to traditional file importing plugins (tag mask or regular expression i
 
 
 
-=== Automated subtitles downloader ===  
+## === Automated subtitles downloader ===  
 
  * Downloads from OpenSubtitles.org  synchronized subtitles for your films or tv episodes in your preferred language(s).
 
