@@ -2,10 +2,10 @@
 
 The entries in bold are considered high priority. For all other entries, their position in the list is not an indicator for their implementation priority.
 
-* * Merge Episodes and Series libraries.
-* * HTBackdrops Backdrop Downloader.
-* * Allow selection of language for the built-in IMDb scraper.
-* * Allow user to change the priority of film details sources / ability to use themoviedb.org or NetFlix as the main film details source.
+* Merge Episodes and Series libraries.
+* HTBackdrops Backdrop Downloader.
+* Allow selection of language for the built-in IMDb scraper.
+* Allow user to change the priority of film details sources / ability to use themoviedb.org or NetFlix as the main film details source.
 * * Optimize the Music Updater for faster performance.
 * * Option to import local trailers into each item's 'Trailer' tag instead of ignoring them.
 * * NetFlix film details scraper.
